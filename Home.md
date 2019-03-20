@@ -4,6 +4,11 @@ Welcome to the Node wiki! Here you will find various information about this repo
 
 * [how to create a fullstack with another of our repos](https://github.com/weareopensource/weareopensource.github.io/wiki)
 
+## Doc 
+
+* [Api Answer]()
+* [Error handling]()
+
 ## Other informations
 
 * [Knowledges](https://github.com/weareopensource/Node/wiki/Knowledges)
