@@ -6,8 +6,8 @@ Welcome to the Node wiki! Here you will find various information about this repo
 
 ## Doc 
 
-* [Api Answer]()
-* [Error handling]()
+* [Api]()
+* [Errors]()
 
 ## Other informations
 
