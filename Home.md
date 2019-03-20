@@ -1,6 +1,6 @@
 Welcome to the Node wiki! Here you will find various information about this repo.
 
-## Swift 
+## Node 
 
 * [how to create a fullstack with another of our repos](https://github.com/weareopensource/weareopensource.github.io/wiki)
 
